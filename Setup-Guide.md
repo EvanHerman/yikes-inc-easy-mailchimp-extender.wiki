@@ -10,4 +10,7 @@ So let's begin generating an API key for use in <strong>YIKES Inc Easy MailChimp
 
 <p>&nbsp;</p>
 
-###### Step 1)
+###### Step 1) Log into Your MailChimp Account
+Lets start by first logging into your <a href="https://login.mailchimp.com/" target="_blank">MailChimp account</a>. Once logged in and on your account dashboard, in the left hand menu you'll want to click you profile image , and when the sliding menu appears click on **'My Profile'**.
+
+<img src="https://cldup.com/57c6zWmaon.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 1">
