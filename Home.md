@@ -32,7 +32,7 @@ This wiki is the main source of documentation for all users and developers worki
 </tr>
 <tr>
 <td>Read all about the team here at <strong>YIKES Inc.</strong>, view our company goals and check out some of our other projects.</td>
-<td>Step-by-step guide to installing <strong>YIKES Inc. Easy MailChimp Extender</strong>, importing forms, and basic customization settings</td>
+<td>Step-by-step guide to installing <strong>YIKES Inc. Easy MailChimp Extender</strong> and importing forms</td>
 <td>About the open-source project, our community and how to contribute</td>
 <td>Detailed technical documentation on extending <strong>YIKES Inc. Easy MailChimp Extender</strong> to fit your needs</td>
 </tr>
