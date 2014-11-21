@@ -1,4 +1,4 @@
-#### Introduction
+## Introduction
 
 Setting up <strong>YIKES Inc Easy MailChimp Extender</strong> is as simple as generating and retrieving a MailChimp API key from your MailChimp account dashboard.
 
