@@ -36,7 +36,7 @@ Now that you've generated the API key, you'll just need to enter it into the set
 
 After pasting your key, you should get response back stating that your API key was valid with a little green check mark.
 
-> If for one reason or another you receive an error response back (such as invalid key), it's worth noting that each error returned from the MailChimp API will be logged into the error log found on the 'Debug Options' settings page.
+> If for one reason or another you receive an error response back (such as invalid key), it's worth noting that each error returned from the MailChimp API will be logged into the <a href="https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Error-Logging" title="Erorr Logging">error log</a> found on the 'Debug Options' settings page.
 
 <img src="https://cldup.com/CaWxlxv-FT.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 4">
 
