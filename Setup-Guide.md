@@ -44,8 +44,6 @@ After pasting your key, you should get response back stating that your API key w
 
 ## Common Issues and Errors
 
-<p>&nbsp;</p>
-
 ### Error Response : Invalid API Key
 
 > The API key input field on the <strong>YIKES Inc. Easy MailChimp Extender</strong> settings page is set to `type="password"` for security reasons. Otherwise this would leave your API key in plain text, and on multi-site or multi-author sites this would be a security concern. On top of `type="password"`, we've base64 encoded the API key using php <a href="http://php.net/manual/en/book.mcrypt.php" target="_blank" title="PHP MCRYPT Module">MCRPYT</a> and a custom encryption key.
