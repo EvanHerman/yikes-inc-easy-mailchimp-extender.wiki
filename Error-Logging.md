@@ -1,0 +1,3 @@
+Having issues? Check out the all new error log at the bottom of the <strong>'Debug Options'</strong> settings page to help diagnose the issue at hand. By default only API Key errors are returned (ie: invalid API key). If you toggle the Advanced Error Logging to true, then <em>all</em> error messages returned from MailChimp will be logged for later viewing.
+
+<img src="https://i.cloudup.com/rVJ5gZLv4r.jpg" alt="All New YIKES Inc MailChimp Error Log" align="center" width="9999">
