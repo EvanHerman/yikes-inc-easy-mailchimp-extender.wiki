@@ -44,12 +44,18 @@ After pasting your key, you should get response back stating that your API key w
 
 ## Common Issues and Errors
 
-* Error Response : Invalid API Key
+<p>&nbsp;</p>
+
+### Error Response : Invalid API Key
+
 > The API key input field on the <strong>YIKES Inc. Easy MailChimp Extender</strong> settings page is set to `type="password"` for security reasons. Otherwise this would leave your API key in plain text, and on multi-site or multi-author sites this would be a security concern. On top of `type="password"`, we've base64 encoded the API key using php `MCRPYT` and a custom encryption key.
 
 > If you use a password manager with your browser, ( such as LastPass, TeamPassword or 1Password ) you may want to temporarily disable them while you enter the API key. Password managers have been known to auto-populate the API key field with your sites stored password, which then returns an invalid key error.
 
-* Error Response : "SSL certificate problem, verify that the CA cert is OK."
+<p>&nbsp;</p>
+
+### Error Response : "SSL certificate problem, verify that the CA cert is OK."
+
 > This bug first appeared when the Shell Shock bug swept the web. In an attempt to prevent attacks to your site many web hosts invalidated your servers CA (or certificate authority). With an invalid CA, MailChimp is unable to validate your site. As a workaround, we've included a setting on the options page'
 
 <img src="https://cldup.com/IGzy8x90PR.jpg" align="center" width="9999" alt="SSL Verify Peer - False">
