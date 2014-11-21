@@ -25,7 +25,7 @@ This wiki is the main source of documentation for all users and developers worki
 </tr>
 <tr>
 <td><a class="internal present" href="http://www.YIKESInc.com" target="_blank">About YIKES Inc.</a></td>
-<td><a class="internal present" href="#">Setup Guide</a></td>
+<td><a class="internal present" href="https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Setup-Guide">Setup Guide</a></td>
 <td><a class="internal present" href="#">Basic Plugin Usage</a></td>
 <td><a class="internal present" href="#">Developer Documentation</a></td>
 </tr>
