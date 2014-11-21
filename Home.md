@@ -1,4 +1,4 @@
-<img src="http://www.yikesinc.com/wp-content/uploads/2012/06/yikes175.png" alt="YIKES Inc. Logo" align="right">
+<a href="http://www.YIKESinc.com" target="_blank"><img src="http://www.yikesinc.com/wp-content/uploads/2012/06/yikes175.png" alt="YIKES Inc. Logo" align="right"></a>
 Welcome to **YIKES Inc. Easy MailChimp Extender** - the absolute best, most powerful and highly extensible MailChimp WordPress plugin around - proudly developed and maintained by [YIKES Inc.](http://www.YIKESinc.com) in Philadelphia, PA.
 
 This wiki is the main source of documentation for all users and developers working with (or contributing to) the **YIKES Inc. Easy MailChimp Extender** WordPress plugin project. If this is your first time using this plugin, we recommend reading through some of the documentation to get familiar with how to use our plugin. We promise, the learning curve is very minimal :ok_hand:
