@@ -8,4 +8,6 @@ Once you have your site linked to your MailChimp account, you'll be able to impo
 
 So let's begin generating an API key for use in <strong>YIKES Inc Easy MailChimp</strong>.
 
+<p>&nbsp;</p>
+
 ###### Step 1)
