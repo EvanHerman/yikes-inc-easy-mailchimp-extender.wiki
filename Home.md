@@ -13,8 +13,8 @@ This wiki is the main source of documentation for all users and developers worki
 <thead>
 <tr>
 <th>About YIKES Inc.</th>
-<th>Project &amp; Community</th>
 <th>Setup Guide</th>
+<th>Plugin Usage</th>
 <th>Technical Documentation</th>
 </tr>
 </thead>
