@@ -41,6 +41,6 @@ This wiki is the main source of documentation for all users and developers worki
 <p>&nbsp;</p>
 
 ## Questions or need help?
-Still have some questions after checking out the documentation , or just looking for some support? You can reach out to use through the [GitHub Issue Tracker](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/issues) or the [WordPress Repository Support Forum](https://wordpress.org/support/view/plugin-reviews/yikes-inc-easy-mailchimp-extender).
+Still have some questions after checking out the documentation , or just looking for some support? You can reach out to us through the [GitHub Issue Tracker](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/issues) or the [WordPress Repository Support Forum](https://wordpress.org/support/view/plugin-reviews/yikes-inc-easy-mailchimp-extender).
 
 <p>&nbsp;</p>
