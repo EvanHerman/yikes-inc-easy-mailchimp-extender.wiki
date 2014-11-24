@@ -1,8 +1,8 @@
 # Docs Navigation
 * [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+* [About YIKES Inc.][about_yikes]
+* [Setup Guide][setup_giode]
 
 [home]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[about_yikes]: http://www.yikesinc.com/
+[setup_giode]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Setup-Guide
