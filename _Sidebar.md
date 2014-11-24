@@ -1,9 +1,9 @@
 # Docs Navigation
-1. [Home][home]
-2. [About YIKES Inc.][about_yikes]
-3. [Setup Guide][setup_guide]
-  *  [Error Logging][error_logging]
-  *  [Common Issues][common_issues]
+### 1. [Home][home]
+### 2. [About YIKES Inc.][about_yikes]
+### 3. [Setup Guide][setup_guide]
+###   *  [Error Logging][error_logging]
+###   *  [Common Issues][common_issues]
 
 [home]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki
 [about_yikes]: http://www.yikesinc.com/
