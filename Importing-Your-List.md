@@ -1,1 +1,1 @@
--
+Once you've created your first list, you'll need to import it into your site using Easy MailChimp Extender plugin. To do so, head over to the 'Manage List Forms' page.
