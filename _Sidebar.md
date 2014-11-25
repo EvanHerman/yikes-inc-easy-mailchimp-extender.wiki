@@ -3,7 +3,7 @@
 #### 2. [About YIKES Inc.][about_yikes]
 #### 3. [Setup Guide][setup_guide]
   *  [Error Logging][error_logging]
-  *  [Common Issues][common_issues]
+  *  [Common Errors][common_issues]
 
 #### 4. [Plugin Usage][plugin_usage]
 
