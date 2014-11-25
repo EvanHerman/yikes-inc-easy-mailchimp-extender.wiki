@@ -6,7 +6,7 @@ Read through some of our guides on using the plugin below:
 
 1. [Creating a basic MailChimp Form](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Creating-a-Basic-MailChimp-List)
 2. [Importing your new form](#)
-3. [Add/Remove fields to/from your new form](#)
+3. [Add/Remove fields to/from your new list](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Importing-Your-List)
 4. [Add/Remove interest groups to/from your new form](#)
 5. [Redirect users on form submission](#)
 6. [Style your new form](#)
