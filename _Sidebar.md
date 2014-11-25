@@ -4,6 +4,7 @@
 #### 3. [Setup Guide][setup_guide]
   *  [Error Logging][error_logging]
   *  [Common Issues][common_issues]
+
 #### 4. [Plugin Usage][plugin_usage]
 
 [home]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki
