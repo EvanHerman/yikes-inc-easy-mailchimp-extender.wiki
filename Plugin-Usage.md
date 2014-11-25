@@ -4,7 +4,7 @@ Once you've created a list, you can easily import it into your WordPress site fo
 
 Read through some of our guides on using the plugin below: 
 
-1. [Creating a basic MailChimp Form](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Creating-a-Basic-MailChimp-Form)
+1. [Creating a basic MailChimp Form](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Creating-a-Basic-MailChimp-List)
 2. [Importing your new form](#)
 3. [Add/Remove fields to/from your new form](#)
 4. [Add/Remove interest groups to/from your new form](#)
