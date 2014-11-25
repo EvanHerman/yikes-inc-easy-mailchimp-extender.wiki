@@ -6,6 +6,13 @@
   *  [Common Errors][common_issues]
 
 #### 4. [Plugin Usage][plugin_usage]
+  1. [Creating a basic MailChimp Form](#)
+  2. [Importing your new form](#)
+  3. [Add/Remove fields to/from your new form](#)
+  4. [Add/Remove interest groups to/from your new form](#)
+  5. [Redirect users on form submission](#)
+  6. [Style your new form](#)
+  7. [Designign a custom template for your new form](#)
 
 [home]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki
 [about_yikes]: http://www.yikesinc.com/
