@@ -7,7 +7,7 @@
 
 #### 4. [Plugin Usage][plugin_usage]
   1. [Creating a basic MailChimp List](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Creating-a-Basic-MailChimp-List)
-  2. [Importing your new list](#)
+  2. [Importing your new list](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Importing-Your-List)
   3. [Add/Remove fields to/from your new list](#)
   4. [Add/Remove interest groups to/from your new list](#)
   5. [Redirect users on form submission](#)
