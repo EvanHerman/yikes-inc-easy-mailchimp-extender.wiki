@@ -16,4 +16,4 @@ Once you've clicked on 'Create List' you'll be presented with the 'Create List' 
 
 Once you've saved the list you're all set to import it to your site. Continue onto the next step of the tutorial for instruction on importing your MailChimp list into your site for use.
 
-[Create a New List](https://i.cloudup.com/INJvcum-N1.png)
+[Importing your new list](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Importing-Your-List)
