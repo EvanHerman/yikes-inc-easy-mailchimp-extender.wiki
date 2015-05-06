@@ -15,18 +15,25 @@ This filter is executed when the specified MailChimp form is rendered on the fro
 Applies to a specific form
 
 ```php
+<?php
+  apply_filters( 'yikes-mailchimp-form-title-'.$form_id , apply_filters( 'the_title' , $form_name ) );
+?>
+```
+
+**Parameters**
+* **$form_title**
+
+The form title of the specified form to alter.
+
+**Examples**
+
+```php
 function alter_mailchimp_form_title( $form_title ) {
 	$form_title = 'New Form Title';
 	return $form_title;
 }
 add_action( 'yikes-mailchimp-form-title-2' , 'alter_mailchimp_form_title' );
 ```
-
-**Parameters**
-
-
-**Examples**
-
 
 **Placement**
 
