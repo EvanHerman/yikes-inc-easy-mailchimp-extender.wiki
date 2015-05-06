@@ -14,10 +14,13 @@
 ### Explanation and Usage Examples
 
 ###### yikes-mailchimp-form-title
+
 **Description**
+
 This filter is executed when the specified MailChimp form is rendered on the front end of your site and can be used to alter the title of a given form.
 
 **Usage**
+
 Applies to a specific form
 
 ```php
