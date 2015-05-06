@@ -4,7 +4,7 @@
 
 ***
 
-###### yikes-mailchimp-form-title
+###### 1. yikes-mailchimp-form-title
 
 **Description**
 
@@ -36,4 +36,8 @@ add_action( 'yikes-mailchimp-form-title-1' , 'alter_mailchimp_form_title' );
 
 **Placement**
 
+This code should be placed in the **functions.php** file of your active theme.
+
 **Source Code**
+
+This filter is located in _process_form_shortcode.php_.
