@@ -15,9 +15,7 @@ This filter is executed when the specified MailChimp form is rendered on the fro
 Applies to a specific form
 
 ```php
-<?php
-  apply_filters( 'yikes-mailchimp-form-title-'.$form_id , apply_filters( 'the_title' , $form_name ) );
-?>
+apply_filters( 'yikes-mailchimp-form-title-'.$form_id , apply_filters( 'the_title' , $form_name ) );
 ```
 
 **Parameters**
