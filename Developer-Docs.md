@@ -1,17 +1,8 @@
 ### Filters
 1. [yikes-mailchimp-form-title]()
 
+___________________________________________________
 
-
-
-
-
-
-
-
-
-
-### Explanation and Usage Examples
 
 ###### yikes-mailchimp-form-title
 
