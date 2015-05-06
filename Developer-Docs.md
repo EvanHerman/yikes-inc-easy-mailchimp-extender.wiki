@@ -13,5 +13,5 @@
 
 ### Explanation and Usage Examples
 
-#### yikes-mailchimp-form-title
+###### yikes-mailchimp-form-title
 
