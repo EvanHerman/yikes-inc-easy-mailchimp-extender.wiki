@@ -46,7 +46,7 @@ This filter is located in _process_form_shortcode.php_.
 ***
 
 
-###### 1. yikes-mailchimp-form-description-FORM_ID 
+###### 2. yikes-mailchimp-form-description-FORM_ID 
 
 **Description**
 
