@@ -1,6 +1,7 @@
 ### Filters
 1. [yikes-mailchimp-form-title-FORM_ID]()
 2. [yikes-mailchimp-form-description-FORM_ID]()
+3. [yikes-mailchimp-redirect-timer]()
 
 ***
 
@@ -83,3 +84,48 @@ This code should be placed in the **functions.php** file of your active theme.
 **Source Code**
 
 This filter is located in _process_form_shortcode.php_.
+
+
+***
+
+
+###### 3.  'yikes-mailchimp-redirect-timer
+
+**Description**
+
+This filter is executed after a successful form submission, and is only fired off if a redirection is set on the form.
+
+**Usage**
+
+Applies to all forms, both ajax and non-ajax.
+
+```php
+apply_filters( 'yikes-mailchimp-redirect-timer' ,  $redirect_time );
+```
+
+**Parameters**
+* **$redirect_time** (in milliseconds)
+
+The amount of time before redirecting a user to the specified page (in milliseconds).
+
+**Examples**
+
+This example will increase the amount of time before a user is redirected from 1500ms (default - 1.5 seconds) to 3000ms (3 seconds), for all forms.
+```php
+function increase_redirect_time( $redirect_time ) {
+	$redirect_time = 3000; // must pass in milliseconds, not seconds (1s = 1000ms)
+	return $redirect_time;
+}
+add_action( 'yikes-mailchimp-redirect-timer' , 'increase_redirect_time' );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _process_form_shortcode.php_.
+
+
+***
