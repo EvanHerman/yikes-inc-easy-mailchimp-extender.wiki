@@ -25,7 +25,7 @@ The form title of the specified form to alter.
 
 **Examples**
 
-This example will alter the form title, on the front end of your site, for **form with id 1** only.
+This example will alter the form title on the front end of your site, for the MailChimp form with **id 1** only.
 ```php
 function alter_mailchimp_form_title( $form_title ) {
 	$form_title = 'New Form Title';
