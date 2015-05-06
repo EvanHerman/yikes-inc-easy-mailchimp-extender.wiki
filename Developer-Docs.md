@@ -132,3 +132,7 @@ This filter is located in _process_form_shortcode.php_.
 
 
 ***
+
+###### 4. yikes-mailchimp-before-submission
+
+_coming_soon..._
