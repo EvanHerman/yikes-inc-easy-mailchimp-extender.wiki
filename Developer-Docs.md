@@ -89,7 +89,7 @@ This filter is located in _process_form_shortcode.php_.
 ***
 
 
-###### 3.  'yikes-mailchimp-redirect-timer
+###### 3.  yikes-mailchimp-redirect-timer
 
 **Description**
 
