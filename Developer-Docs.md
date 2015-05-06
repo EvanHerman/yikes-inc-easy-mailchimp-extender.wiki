@@ -4,7 +4,7 @@
 ___________________________________________________
 
 
-###### yikes-mailchimp-form-title
+###### 1) yikes-mailchimp-form-title
 
 **Description**
 
