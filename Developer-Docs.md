@@ -5,6 +5,7 @@
 2. [yikes-mailchimp-form-description-FORM_ID]()
 3. [yikes-mailchimp-redirect-timer]()
 4. [yikes-mailchimp-before-submission]()
+5. [yikes-mailchimp-before-submission-FORM_ID]()
 
 ***
 
