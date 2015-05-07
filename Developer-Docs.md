@@ -6,6 +6,7 @@
 3. [yikes-mailchimp-redirect-timer]()
 4. [yikes-mailchimp-before-submission]()
 5. [yikes-mailchimp-before-submission-FORM_ID]()
+6. [yikes-mailchimp-after-submission]()
 
 ***
 
@@ -243,6 +244,151 @@ Array (
    [FNAME] => John 
    [optin_time] => 2015-05-07 21:21:25 
 )
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
+
+
+
+***
+
+
+###### 6. yikes-mailchimp-after-submission
+
+**Description**
+
+This filter is executed after a successful form submission, and is fired off directly after the data is successfully sent over to MailChimp. This filter can be used to store submitted user data in the database, used to create new users who any other appropriate functionality.
+
+**Usage**
+
+Applies to all forms.
+
+```php
+do_action( 'yikes-mailchimp-after-submission' , $merge_variables );
+```
+
+**Parameters**
+* **$user_data** 
+
+An array of all of the user provided data when the form was submit, including interest groups.
+eg:
+```php
+Array ( 
+   [EMAIL] => user-email@gmail.com 
+   [FNAME] => User First Name 
+   [optin_time] => 2015-05-07 21:21:25 
+)
+```
+
+**Examples**
+
+This example will create a new subscriber user each time the form is filled out, as long as the username isn't already taken. The following function should be tightened up for production use, this is an example.
+```php
+function create_user_on_mailchimp_submission( $user_data ) {
+    $username = $user_data['FNAME'];
+    $password = generateUserPassword();
+    $email = $user_data['EMAIL'];
+
+	if (username_exists( $username ) == null && email_exists( $email ) == false) {
+            $user_id = wp_create_user( $username, $password, $email );
+            $user = get_user_by( 'id', $user_id );
+            $user->add_role( 'subscriber' );
+	    // trigger registration email
+	    wp_new_user_notification( $user_id, $password );
+        }
+}	
+add_action( 'yikes-mailchimp-after-submission' , 'create_user_on_mailchimp_submission' );
+```
+
+and for anyone who would like to use the above function, you'll need the `generateUserPassword();` function used above.
+```php
+function generateUserPassword($length = 12) {
+    $characters = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    $charactersLength = strlen($characters);
+    $randomString = '';
+    for ($i = 0; $i < $length; $i++) {
+        $randomString .= $characters[rand(0, $charactersLength - 1)];
+    }
+    return $randomString;
+}
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
+
+
+***
+
+
+###### 7. yikes-mailchimp-after-submission-FORM_ID
+
+**Description**
+
+This filter is executed after a successful form submission, and is fired off directly after the data is successfully sent over to MailChimp. This filter can be used to store submitted user data in the database, used to create new users who any other appropriate functionality.
+
+**Usage**
+
+Applies to a specified form.
+
+```php
+do_action( 'yikes-mailchimp-after-submission-'.$form , $merge_variables );
+```
+
+**Parameters**
+* **$user_data** 
+
+An array of all of the user provided data when the form was submit, including interest groups.
+eg:
+```php
+Array ( 
+   [EMAIL] => user-email@gmail.com 
+   [FNAME] => User First Name 
+   [optin_time] => 2015-05-07 21:21:25 
+)
+```
+
+**Examples**
+
+This example will create a new subscriber user each time the form is filled out, as long as the username isn't already taken. The following function should be tightened up for production use, this is an example.
+```php
+function create_user_on_mailchimp_submission( $user_data ) {
+    $username = $user_data['FNAME'];
+    $password = generateUserPassword();
+    $email = $user_data['EMAIL'];
+
+	if (username_exists( $username ) == null && email_exists( $email ) == false) {
+            $user_id = wp_create_user( $username, $password, $email );
+            $user = get_user_by( 'id', $user_id );
+            $user->add_role( 'subscriber' );
+	    // trigger registration email
+	    wp_new_user_notification( $user_id, $password );
+        }
+}	
+add_action( 'yikes-mailchimp-after-submission-1' , 'create_user_on_mailchimp_submission' );
+```
+
+and for anyone who would like to use the above function, you'll need the `generateUserPassword();` function used above.
+```php
+function generateUserPassword($length = 12) {
+    $characters = '0123456789abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ';
+    $charactersLength = strlen($characters);
+    $randomString = '';
+    for ($i = 0; $i < $length; $i++) {
+        $randomString .= $characters[rand(0, $charactersLength - 1)];
+    }
+    return $randomString;
+}
 ```
 
 **Placement**
