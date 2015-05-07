@@ -1,12 +1,13 @@
 **In Progress...**
 
 ### Filters
-1. [yikes-mailchimp-form-title-FORM_ID]()
-2. [yikes-mailchimp-form-description-FORM_ID]()
-3. [yikes-mailchimp-redirect-timer]()
-4. [yikes-mailchimp-before-submission]()
-5. [yikes-mailchimp-before-submission-FORM_ID]()
-6. [yikes-mailchimp-after-submission]()
+1. [yikes-mailchimp-form-title-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#1-yikes-mailchimp-form-title-form_id)
+2. [yikes-mailchimp-form-description-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#2-yikes-mailchimp-form-description-form_id)
+3. [yikes-mailchimp-redirect-timer](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#3--yikes-mailchimp-redirect-timer)
+4. [yikes-mailchimp-before-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#4-yikes-mailchimp-before-submission)
+5. [yikes-mailchimp-before-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#5-yikes-mailchimp-before-submission-form_id)
+6. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#6-yikes-mailchimp-after-submission)
+7. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#7-yikes-mailchimp-after-submission-form_id)
 
 ***
 
