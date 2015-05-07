@@ -214,6 +214,14 @@ Array (
 )
 ```
 
+after the filter below is executed, the result would then be (assuming the current logged in users first name is John):
+```php
+Array ( 
+   [EMAIL] => user-email@gmail.com 
+   [FNAME] => John 
+   [optin_time] => 2015-05-07 21:21:25 
+)
+```
 **Examples**
 
 This example will populate the first name field with the current users first name, only if they are logged in. This will only effect the form with **id 1**.
@@ -226,6 +234,15 @@ function populate_user_firstname( $user_data ) {
 	return $user_data;
 }
 add_filter( 'yikes-mailchimp-before-submission-1' , 'populate_user_firstname' );
+```
+
+after the filter below is executed, the result would then be (assuming the current logged in users first name is John):
+```php
+Array ( 
+   [EMAIL] => user-email@gmail.com 
+   [FNAME] => John 
+   [optin_time] => 2015-05-07 21:21:25 
+)
 ```
 
 **Placement**
