@@ -138,7 +138,7 @@ This filter is located in _process_form_shortcode.php_.
 
 **Description**
 
-This filter is executed after a successful form submission, and is fired off right before the data is sent over to MailChimp.
+This filter is executed after a successful form submission, and is fired off right before the data is sent over to MailChimp. This filter can be used to dynamically populate any of the fields, visible or not, with user data or any other data you see fit.
 
 **Usage**
 
@@ -191,7 +191,7 @@ This filter is located in _process_form_submission.php_ & _process_form_submissi
 
 **Description**
 
-This filter is executed after a successful form submission, and is fired off right before the data is sent over to MailChimp.
+This filter is executed after a successful form submission, and is fired off right before the data is sent over to MailChimp. This filter can be used to dynamically populate any of the fields, visible or not, with user data or any other data you see fit.
 
 **Usage**
 
