@@ -135,4 +135,102 @@ This filter is located in _process_form_shortcode.php_.
 
 ###### 4. yikes-mailchimp-before-submission
 
-_coming soon..._
+**Description**
+
+This filter is executed after a successful form submission, and is fired off right before the data is sent over to MailChimp.
+
+**Usage**
+
+Applies to all forms, both ajax and non-ajax.
+
+```php
+apply_filters( 'yikes-mailchimp-before-submission' , $merge_variables );
+```
+
+**Parameters**
+* **$user_data** 
+
+An array of all of the user provided data when the form was submit, including interest groups.
+eg:
+```php
+Array ( 
+   [EMAIL] => user-email@gmail.com 
+   [FNAME] => User First Name 
+   [optin_time] => 2015-05-07 21:21:25 
+)
+```
+
+**Examples**
+
+This example will populate the first name field with the current users first name, only if they are logged in.
+```php
+function populate_user_firstname( $user_data ) {
+	if( is_user_logged_in() ) {
+		get_currentuserinfo();
+		$user_data['FNAME'] = $current_user->user_firstname;
+	}
+	return $user_data;
+}
+add_filter( 'yikes-mailchimp-before-submission' , 'populate_user_firstname' );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
+
+
+***
+
+
+###### 5. yikes-mailchimp-before-submission-FORM_ID
+
+**Description**
+
+This filter is executed after a successful form submission, and is fired off right before the data is sent over to MailChimp.
+
+**Usage**
+
+Applies to a specified form, both ajax and non-ajax.
+
+```php
+apply_filters( 'yikes-mailchimp-before-submission-'.$form , $merge_variables );
+```
+
+**Parameters**
+* **$user_data** 
+
+An array of all of the user provided data when the form was submit, including interest groups.
+eg:
+```php
+Array ( 
+   [EMAIL] => user-email@gmail.com 
+   [FNAME] => User First Name 
+   [optin_time] => 2015-05-07 21:21:25 
+)
+```
+
+**Examples**
+
+This example will populate the first name field with the current users first name, only if they are logged in. This will only effect the form with **id 1**.
+```php
+function populate_user_firstname( $user_data ) {
+	if( is_user_logged_in() ) {
+		get_currentuserinfo();
+		$user_data['FNAME'] = $current_user->user_firstname;
+	}
+	return $user_data;
+}
+add_filter( 'yikes-mailchimp-before-submission-1' , 'populate_user_firstname' );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
