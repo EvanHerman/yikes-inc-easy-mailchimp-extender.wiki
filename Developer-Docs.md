@@ -299,8 +299,8 @@ function create_user_on_mailchimp_submission( $user_data ) {
             $user_id = wp_create_user( $username, $password, $email );
             $user = get_user_by( 'id', $user_id );
             $user->add_role( 'subscriber' );
-	    // trigger registration email
-	      wp_new_user_notification( $user_id, $password );
+	        // trigger registration email
+	        wp_new_user_notification( $user_id, $password );
         }
 }	
 add_action( 'yikes-mailchimp-after-submission' , 'create_user_on_mailchimp_submission' );
@@ -371,8 +371,8 @@ function create_user_on_mailchimp_submission( $user_data ) {
             $user_id = wp_create_user( $username, $password, $email );
             $user = get_user_by( 'id', $user_id );
             $user->add_role( 'subscriber' );
-	    // trigger registration email
-	      wp_new_user_notification( $user_id, $password );
+	        // trigger registration email
+	        wp_new_user_notification( $user_id, $password );
         }
 }	
 add_action( 'yikes-mailchimp-after-submission-1' , 'create_user_on_mailchimp_submission' );
