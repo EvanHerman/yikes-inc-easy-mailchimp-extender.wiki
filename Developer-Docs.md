@@ -462,7 +462,7 @@ do_action( 'yikes-mailchimp-menu' );
 
 **Parameters**
 
-none
+* **none**
 
 **Examples**
 
