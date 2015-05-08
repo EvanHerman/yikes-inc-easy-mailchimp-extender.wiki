@@ -1,5 +1,3 @@
-**In Progress...**
-
 ### Filters
 1. [yikes-mailchimp-form-title-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#1-yikes-mailchimp-form-title-form_id)
 2. [yikes-mailchimp-form-description-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#2-yikes-mailchimp-form-description-form_id)
