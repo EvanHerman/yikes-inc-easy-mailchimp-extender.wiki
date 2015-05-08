@@ -8,6 +8,7 @@
 5. [yikes-mailchimp-before-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#5-yikes-mailchimp-before-submission-form_id)
 6. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#6-yikes-mailchimp-after-submission)
 7. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#7-yikes-mailchimp-after-submission-form_id)
+8. []()
 
 ***
 
@@ -399,3 +400,45 @@ This code should be placed in the **functions.php** file of your active theme.
 **Source Code**
 
 This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
+
+
+***
+
+
+###### 8. yikes-mailchimp-user-role-access
+
+**Description**
+
+This filter is allows you to alter who can access Easy MailChimp by Yikes Inc., by capability.
+
+**Usage**
+
+Alters who can access Easy MailChimp in the dashboard.
+
+```php
+apply_filters( 'yikes-mailchimp-user-role-access' , 'manage_options' ), 
+```
+
+**Parameters**
+* **$capability** 
+
+The minimum [capability](https://codex.wordpress.org/Roles_and_Capabilities) required to access the dashboard page, edit forms, alter account info etc.
+
+**Examples**
+
+This example will allow editors and admins to access the Easy MailChimp menu item in the dashboard. (Because both user roles have the cabaility 'delete_others_pages'.
+```php
+function alter_yikes_easy_mailchimp_access( $capability ) {
+	$capability = 'delete_others_pages'; // allow editors & admins to access Easy MailChimp
+	return $capability;
+}
+add_action( 'yikes-mailchimp-user-role-access' , 'alter_yikes_easy_mailchimp_access' );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in class-yikes-inc-easy-mailchimp-extender-admin.php_ & _process_form_shortcode.php_
