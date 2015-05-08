@@ -8,7 +8,7 @@
 5. [yikes-mailchimp-before-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#5-yikes-mailchimp-before-submission-form_id)
 6. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#6-yikes-mailchimp-after-submission)
 7. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#7-yikes-mailchimp-after-submission-form_id)
-8. []()
+8. [yikes-mailchimp-user-role-access]()
 
 ***
 
