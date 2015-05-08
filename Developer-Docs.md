@@ -183,7 +183,7 @@ This code should be placed in the **functions.php** file of your active theme.
 
 **Source Code**
 
-This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
+This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_.
 
 
 ***
@@ -398,7 +398,7 @@ This code should be placed in the **functions.php** file of your active theme.
 
 **Source Code**
 
-This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
+This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_.
 
 
 ***
@@ -440,7 +440,7 @@ This code should be placed in the **functions.php** file of your active theme.
 
 **Source Code**
 
-This filter is located in class-yikes-inc-easy-mailchimp-extender-admin.php_ & _process_form_shortcode.php_
+This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_ & _process_form_shortcode.php_.
 
 
 ***
@@ -488,4 +488,4 @@ This code should be placed in the **functions.php** file of your active theme.
 
 **Source Code**
 
-This filter is located in class-yikes-inc-easy-mailchimp-extender-admin.php_
+This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_.
