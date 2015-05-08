@@ -7,6 +7,7 @@
 6. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#6-yikes-mailchimp-after-submission)
 7. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#7-yikes-mailchimp-after-submission-form_id)
 8. [yikes-mailchimp-user-role-access](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Developer-Docs#8-yikes-mailchimp-user-role-access)
+9. [yikes-mailchimp-menu]()
 
 ***
 
@@ -440,3 +441,51 @@ This code should be placed in the **functions.php** file of your active theme.
 **Source Code**
 
 This filter is located in class-yikes-inc-easy-mailchimp-extender-admin.php_ & _process_form_shortcode.php_
+
+
+***
+
+
+###### 9. yikes-mailchimp-menu
+
+**Description**
+
+This filter enables you to nest new menu items inside of the parent 'Easy MailChimp' menu item in the dashboard.
+
+**Usage**
+
+Hook to generate a custom, user defined, menu item.
+
+```php
+do_action( 'yikes-mailchimp-menu' ); 
+```
+
+**Parameters**
+
+none
+
+**Examples**
+
+This example will generate a new menu item below 'Upgrade to Pro', nested inside of 'Easy MailChimp'. You'll need to setup pa callback to render some content in the new page, this is how to add the menu item.
+```php
+function add_new_subpage_to_easy_mailchimp() {
+		// Add a new menu just above 'Upgrade to Pro' (or to the end of the menu items if using pro)
+		add_submenu_page(
+			'yikes-inc-easy-mailchimp', // required, parent menu item slug
+			__( 'New Page' , 'yikes-inc-easy-mailchimp-extender' ),
+			__( 'New Page' , 'yikes-inc-easy-mailchimp-extender' ), 
+			apply_filters( 'yikes-mailchimp-user-role-access' , 'manage_options' ),  // allows you to change who can access this page, should remain in place
+			'yikes-inc-easy-mailchimp-new-page', // new page slug
+			'generate_new_page' // callback to render our new page
+		);		
+}
+add_action( 'yikes-mailchimp-menu' , 'add_new_subpage_to_easy_mailchimp' , 11 );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in class-yikes-inc-easy-mailchimp-extender-admin.php_
