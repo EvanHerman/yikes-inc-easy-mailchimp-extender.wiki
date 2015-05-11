@@ -1,6 +1,4 @@
-Video Walkthrough:
-[MailChimp API Key Docs](http://kb.mailchimp.com/accounts/management/about-api-keys#Find-or-Generate-Your-API-Key)
-
+If this is your first account with MailChimp it is recommended you read over the [MailChimp API Key Docs](http://kb.mailchimp.com/accounts/management/about-api-keys#Find-or-Generate-Your-API-Key). There is also an included video walkthrough of the following process.
 
 Setting up <strong>YIKES Inc Easy MailChimp Extender</strong> is as simple as generating and retrieving a MailChimp API key from your MailChimp account dashboard.
 
