@@ -4,9 +4,9 @@ Setting up <strong>YIKES Inc Easy MailChimp Extender</strong> is as simple as ge
 
 In the following steps we'll outline how to generate a MailChimp API key for use in connecting your self hosted WordPress.org site with your <a href="http://mailchimp.com/" target="_blank">MailChimp</a> account. Linking up the two accounts allows for some really awesome functionality you won't find in other plugins.
 
-Once you have your site linked to your MailChimp account, you'll be able to import forms you've previously setup, view campaign statistic data (including but not limited to click, bounce and open percentages, number of unsubscribes and more...), add edit or remove fields and interest groups from your lists and so much more.
+Once you have your site linked to your MailChimp account, you'll be able to import forms you've previously setup, view account info and start capturing user emails!
 
-So let's begin by generating an API key for use with <strong>YIKES Inc Easy MailChimp Extender</strong>.
+So let's begin by generating an API key for use with <strong>Easy MailChimp by YIKES Inc</strong>.
 
 <p>&nbsp;</p>
 
