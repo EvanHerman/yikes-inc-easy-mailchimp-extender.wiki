@@ -20,7 +20,7 @@ Lets start by first logging into your <a href="https://login.mailchimp.com/" tar
 ## Step 2) Navigate to the API Keys Page
 Once on your profile settings page, in the menu towards the top of the page you'll want to click on **'Extras'** and then select **'API Keys'**.
 
-<img src="https://cldup.com/Yf3E053oxb.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 2">
+<img src="https://cloudup.com/ijs6OIPC1jX" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 2">
 
 <p>&nbsp;</p>
 
