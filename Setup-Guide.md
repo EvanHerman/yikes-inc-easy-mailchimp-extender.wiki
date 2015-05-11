@@ -1,8 +1,8 @@
 If this is your first account with MailChimp it is recommended you read over the [MailChimp API Key Docs](http://kb.mailchimp.com/accounts/management/about-api-keys#Find-or-Generate-Your-API-Key). There is also an included video walkthrough of the following process.
 
-Setting up <strong>YIKES Inc Easy MailChimp Extender</strong> is as simple as generating and retrieving a MailChimp API key from your MailChimp account dashboard.
-
 ***
+
+Setting up <strong>YIKES Inc Easy MailChimp Extender</strong> is as simple as generating and retrieving a MailChimp API key from your MailChimp account dashboard.
 
 In the following steps we'll outline how to generate a MailChimp API key for use in connecting your self hosted WordPress.org site with your <a href="http://mailchimp.com/" target="_blank">MailChimp</a> account. Linking up the two accounts allows for some really awesome functionality you won't find in other plugins.
 
