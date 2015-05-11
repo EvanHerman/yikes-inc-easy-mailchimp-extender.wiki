@@ -34,11 +34,9 @@ Once on the API screen, you'll want to start by clicking on **'Create a Key'** t
 <p>&nbsp;</p>
 
 ## Step 4) Enter the API Key into the Plugin
-Now that you've generated the API key, you'll just need to enter it into the settings page. First copy the API key from the input field on your API settings page. Then you'll want to Navigate over to the <strong>YIKES Inc. Easy MailChimp Extender Settings Page</strong> and paste in your newly created API key.
+Now that you've generated the API key, you'll just need to enter it into the settings page. First copy the API key from the input field on your API settings page. Then you'll want to Navigate over to the <strong>Easy MailChimp Settings Page</strong> and paste in your newly created API key into the appropriate field.
 
-After pasting your key, you should get response back stating that your API key was valid with a little green check mark.
-
-> If for one reason or another you receive an error response back (such as invalid key), it's worth noting that each error returned from the MailChimp API will be logged into the <a href="https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Error-Logging" title="Erorr Logging">error log</a> found on the 'Debug Options' settings page.
+After pasting your key, you can save your settings. Once saved the small 'Not Connected' indicator should turn green and change to 'Connected' to indicate you made a successful connection to your MailChimp account.
 
 <img src="https://cldup.com/Hlgj30XqsJ.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 4">
 
