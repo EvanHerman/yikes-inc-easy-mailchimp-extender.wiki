@@ -48,16 +48,12 @@ After pasting your key, you should get response back stating that your API key w
 
 <img src="https://cldup.com/yEVNDFhiAE.jpg" align="center" width="99999" alt="Common Errors">
 
-### Error Response : Invalid API Key
-
-> The API key input field on the <strong>YIKES Inc. Easy MailChimp Extender</strong> settings page is set to `type="password"` for security reasons. Otherwise this would leave your API key in plain text, and on multi-site or multi-author sites this would be a security concern. On top of `type="password"`, we've base64 encoded the API key using php <a href="http://php.net/manual/en/book.mcrypt.php" target="_blank" title="PHP MCRYPT Module">MCRPYT</a> and a custom encryption key.
-
-> If you use a password manager with your browser, ( such as LastPass, TeamPassword or 1Password ) you may want to temporarily disable them while you enter the API key. Password managers have been known to auto-populate the API key field with your sites stored password, which then returns an invalid key error.
+> If you run into an issue when connecting your site to your MailChimp account, you'll see an error message displayed below the API key field explaining what the issue is. This is the response returned from the MailChimp API, so this will give you a much better idea of what may be going wrong.
 
 <p>&nbsp;</p>
 
 #### Error Response : "SSL certificate problem, verify that the CA cert is OK."
 
-> This bug first appeared when the Shell Shock bug swept the web. In an attempt to prevent attacks to your site many web hosts invalidated your servers CA (or certificate authority). With an invalid CA, MailChimp is unable to validate your site. As a workaround, we've included a setting on the options page'
+> This bug first appeared when the Shell Shock bug swept the web. In an attempt to prevent attacks to your site many web hosts invalidated your servers CA (or certificate authority). With an invalid CA, MailChimp is unable to validate your site.
 
 If you are on a localhost install, please see the following article: http://redwebturtle.blogspot.com/2013/09/mailchimp-api-v20-ssl-error-solution.html
