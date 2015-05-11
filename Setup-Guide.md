@@ -24,12 +24,12 @@ Once on your profile settings page, in the menu towards the top of the page you'
 
 <p>&nbsp;</p>
 
-## Step 3) Navigate to the API Keys Page
+## Step 3) Generate the API Key
 Once on the API screen, you'll want to start by clicking on **'Create a Key'** towards the bottom left hand corner of the page. A unique API key will then be generated for you.
 
 > **Please Note** : This API key should be protected in the same way you protect your passwords. The API key we just generated is, essentially, another password into your MailChimp account. If your API key ends up in the wrong hands, that person would then have unrestricted access to your account via API calls. Which means they could do nearly anything you could from the MailChimp site.
 
-<img src="https://cldup.com/9UEOhoi-C2.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 3">
+<img src="https://cldup.com/M1q6V2v2Wu.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 3">
 
 <p>&nbsp;</p>
 
@@ -40,11 +40,13 @@ After pasting your key, you should get response back stating that your API key w
 
 > If for one reason or another you receive an error response back (such as invalid key), it's worth noting that each error returned from the MailChimp API will be logged into the <a href="https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Error-Logging" title="Erorr Logging">error log</a> found on the 'Debug Options' settings page.
 
-<img src="https://cldup.com/CaWxlxv-FT.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 4">
+<img src="https://cldup.com/Hlgj30XqsJ.jpg" align="center" width="99999" alt="YIKES Inc Easy MailChimp Extender - Setup Step 4">
 
 <p>&nbsp;</p>
 
 ## Common Issues and Errors
+
+<img src="https://cldup.com/yEVNDFhiAE.jpg" align="center" width="99999" alt="Common Errors">
 
 ### Error Response : Invalid API Key
 
@@ -58,4 +60,4 @@ After pasting your key, you should get response back stating that your API key w
 
 > This bug first appeared when the Shell Shock bug swept the web. In an attempt to prevent attacks to your site many web hosts invalidated your servers CA (or certificate authority). With an invalid CA, MailChimp is unable to validate your site. As a workaround, we've included a setting on the options page'
 
-<img src="https://cldup.com/IGzy8x90PR.jpg" align="center" width="9999" alt="SSL Verify Peer - False">
+If you are on a localhost install, please see the following article: http://redwebturtle.blogspot.com/2013/09/mailchimp-api-v20-ssl-error-solution.html
