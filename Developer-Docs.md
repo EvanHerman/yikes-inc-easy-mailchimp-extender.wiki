@@ -310,9 +310,15 @@ This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_ & 
 
 
 ## Actions
-###### 1. yikes-mailchimp-before-submission
-###### 2. yikes-mailchimp-after-submission
-###### 3. yikes-mailchimp-menu
+###### 1. [yikes-mailchimp-menu]()
+###### 2. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#2-yikes-mailchimp-after-submission-1)
+###### 3. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#3-yikes-mailchimp-after-submission-form_id)
+
+
+***
+
+
+###### 1. yikes-mailchimp-menu
 
 **Description**
 
@@ -355,6 +361,10 @@ This code should be placed in the **functions.php** file of your active theme.
 **Source Code**
 
 This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_.
+
+
+***
+
 
 ###### 2. yikes-mailchimp-after-submission
 
