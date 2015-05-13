@@ -539,8 +539,68 @@ function content_for_checkboxes( $integration_type ) {
 				</p>';	
 }
 // after the checkbox
+add_filter( 'yikes-mailchimp-before-checkbox' , 'content_for_checkboxes' );
+```
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in all of the checkbox integration class extensions found in, 'public/classes/checkbox-integrations/`.
+***
+
+
+###### 5. yikes-mailchimp-after-checkbox
+
+**Description**
+
+This action is executed after the checkbox integration (comment form, registraion form, easy digital downloads, woocommerce etc.) is rendered on the page. This is useful to place any type of content after the checkbox.
+
+**Usage**
+
+Applies to all checkbox integrations.
+
+```php
+do_action( 'yikes-mailchimp-before-checkbox' , $this->type )
+```
+
+**Parameters**
+* **$this->type** 
+
+The type of integration being rendered( ie. comment_form, registration_form, easy_digital_downloads etc)
+
+
+**Examples**
+
+This example will render out a small disclaimer before the checkbox is rendered on the page.
+```php
+function content_for_checkboxes( $integration_type ) {
+		echo '<p style="display:block;margin:.75em 0;">
+					<em>
+						<small>We will never sell or trade your personal info, this is for internal use only.</small>
+					</em>
+				</p>';	
+}
+// after the checkbox
 add_filter( 'yikes-mailchimp-after-checkbox' , 'content_for_checkboxes' );
 ```
+
+You can also target specific checkbox integrations. Say you only wanted to display the disclaimer to users who are going to be subscribed after leaving a comment, aka 'comment_form' integration, you could do something like the following:
+
+```php
+function content_for_checkboxes( $integration_type ) {
+	// comment form
+	if( $integration_type == 'comment_form' ) {
+		echo '<p>
+					<em>We will never sell or trade your personal info, this is for internal use only.</em>
+				</p>';
+	}
+}
+// after the checkbox
+add_filter( 'yikes-mailchimp-after-checkbox' , 'content_for_checkboxes' )
+```
+
 **Placement**
 
 This code should be placed in the **functions.php** file of your active theme.
