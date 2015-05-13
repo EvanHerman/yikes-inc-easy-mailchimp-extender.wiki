@@ -6,12 +6,18 @@ _**In Progress...**_
 3. [yikes-mailchimp-redirect-timer](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#3--yikes-mailchimp-redirect-timer)
 4. [yikes-mailchimp-before-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#4-yikes-mailchimp-before-submission)
 5. [yikes-mailchimp-before-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#5-yikes-mailchimp-before-submission-form_id)
-6. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#6-yikes-mailchimp-after-submission)
-7. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#7-yikes-mailchimp-after-submission-form_id)
 8. [yikes-mailchimp-user-role-access](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Developer-Docs#8-yikes-mailchimp-user-role-access)
-9. [yikes-mailchimp-menu](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Developer-Docs#9-yikes-mailchimp-menu)
 
+
+### Actions
+1. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#6-yikes-mailchimp-after-submission)
+2. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#7-yikes-mailchimp-after-submission-form_id)
+3. [yikes-mailchimp-menu](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Developer-Docs#9-yikes-mailchimp-menu)
 ***
+
+
+## Filters
+
 
 ###### 1. yikes-mailchimp-form-title-FORM_ID
 
@@ -258,11 +264,99 @@ This code should be placed in the **functions.php** file of your active theme.
 This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_
 
 
+***
+
+
+###### 8. yikes-mailchimp-user-role-access
+
+**Description**
+
+This filter is allows you to alter who can access Easy MailChimp by Yikes Inc., by capability.
+
+**Usage**
+
+Alters who can access Easy MailChimp in the dashboard.
+
+```php
+apply_filters( 'yikes-mailchimp-user-role-access' , 'manage_options' ), 
+```
+
+**Parameters**
+* **$capability** 
+
+The minimum [capability](https://codex.wordpress.org/Roles_and_Capabilities) required to access the dashboard page, edit forms, alter account info etc.
+
+**Examples**
+
+This example will allow editors and admins to access the Easy MailChimp menu item in the dashboard. (Because both user roles have the cabaility 'delete_others_pages'.
+```php
+function alter_yikes_easy_mailchimp_access( $capability ) {
+	$capability = 'delete_others_pages'; // allow editors & admins to access Easy MailChimp
+	return $capability;
+}
+add_action( 'yikes-mailchimp-user-role-access' , 'alter_yikes_easy_mailchimp_access' );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_ & _process_form_shortcode.php_.
+
 
 ***
 
 
-###### 6. yikes-mailchimp-after-submission
+## Actions
+###### 1. yikes-mailchimp-before-submission
+###### 2. yikes-mailchimp-after-submission
+###### 3. yikes-mailchimp-menu
+
+**Description**
+
+This filter enables you to nest new menu items inside of the parent 'Easy MailChimp' menu item in the dashboard.
+
+**Usage**
+
+Hook to generate a custom, user defined, menu item.
+
+```php
+do_action( 'yikes-mailchimp-menu' ); 
+```
+
+**Parameters**
+
+* **none**
+
+**Examples**
+
+This example will generate a new menu item below 'Upgrade to Pro', nested inside of 'Easy MailChimp'. You'll need to setup pa callback to render some content in the new page, this is how to add the menu item.
+```php
+function add_new_subpage_to_easy_mailchimp() {
+		// Add a new menu just above 'Upgrade to Pro' (or to the end of the menu items if using pro)
+		add_submenu_page(
+			'yikes-inc-easy-mailchimp', // required, parent menu item slug
+			__( 'New Page' , 'yikes-inc-easy-mailchimp-extender' ),
+			__( 'New Page' , 'yikes-inc-easy-mailchimp-extender' ), 
+			apply_filters( 'yikes-mailchimp-user-role-access' , 'manage_options' ),  // allows you to change who can access this page, should remain in place
+			'yikes-inc-easy-mailchimp-new-page', // new page slug
+			'generate_new_page' // callback to render our new page
+		);		
+}
+add_action( 'yikes-mailchimp-menu' , 'add_new_subpage_to_easy_mailchimp' , 11 );
+```
+
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_.
+
+###### 2. yikes-mailchimp-after-submission
 
 **Description**
 
@@ -334,7 +428,7 @@ This filter is located in _process_form_submission.php_ & _process_form_submissi
 ***
 
 
-###### 7. yikes-mailchimp-after-submission-FORM_ID
+###### 3. yikes-mailchimp-after-submission-FORM_ID
 
 **Description**
 
@@ -401,93 +495,3 @@ This code should be placed in the **functions.php** file of your active theme.
 **Source Code**
 
 This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_.
-
-
-***
-
-
-###### 8. yikes-mailchimp-user-role-access
-
-**Description**
-
-This filter is allows you to alter who can access Easy MailChimp by Yikes Inc., by capability.
-
-**Usage**
-
-Alters who can access Easy MailChimp in the dashboard.
-
-```php
-apply_filters( 'yikes-mailchimp-user-role-access' , 'manage_options' ), 
-```
-
-**Parameters**
-* **$capability** 
-
-The minimum [capability](https://codex.wordpress.org/Roles_and_Capabilities) required to access the dashboard page, edit forms, alter account info etc.
-
-**Examples**
-
-This example will allow editors and admins to access the Easy MailChimp menu item in the dashboard. (Because both user roles have the cabaility 'delete_others_pages'.
-```php
-function alter_yikes_easy_mailchimp_access( $capability ) {
-	$capability = 'delete_others_pages'; // allow editors & admins to access Easy MailChimp
-	return $capability;
-}
-add_action( 'yikes-mailchimp-user-role-access' , 'alter_yikes_easy_mailchimp_access' );
-```
-
-**Placement**
-
-This code should be placed in the **functions.php** file of your active theme.
-
-**Source Code**
-
-This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_ & _process_form_shortcode.php_.
-
-
-***
-
-
-###### 9. yikes-mailchimp-menu
-
-**Description**
-
-This filter enables you to nest new menu items inside of the parent 'Easy MailChimp' menu item in the dashboard.
-
-**Usage**
-
-Hook to generate a custom, user defined, menu item.
-
-```php
-do_action( 'yikes-mailchimp-menu' ); 
-```
-
-**Parameters**
-
-* **none**
-
-**Examples**
-
-This example will generate a new menu item below 'Upgrade to Pro', nested inside of 'Easy MailChimp'. You'll need to setup pa callback to render some content in the new page, this is how to add the menu item.
-```php
-function add_new_subpage_to_easy_mailchimp() {
-		// Add a new menu just above 'Upgrade to Pro' (or to the end of the menu items if using pro)
-		add_submenu_page(
-			'yikes-inc-easy-mailchimp', // required, parent menu item slug
-			__( 'New Page' , 'yikes-inc-easy-mailchimp-extender' ),
-			__( 'New Page' , 'yikes-inc-easy-mailchimp-extender' ), 
-			apply_filters( 'yikes-mailchimp-user-role-access' , 'manage_options' ),  // allows you to change who can access this page, should remain in place
-			'yikes-inc-easy-mailchimp-new-page', // new page slug
-			'generate_new_page' // callback to render our new page
-		);		
-}
-add_action( 'yikes-mailchimp-menu' , 'add_new_subpage_to_easy_mailchimp' , 11 );
-```
-
-**Placement**
-
-This code should be placed in the **functions.php** file of your active theme.
-
-**Source Code**
-
-This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_.
