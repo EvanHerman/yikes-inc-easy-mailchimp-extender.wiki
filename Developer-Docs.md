@@ -64,7 +64,7 @@ This filter is located in _process_form_shortcode.php_.
 ***
 
 
-###### 2. yikes-mailchimp-form-description-FORM_ID 
+#### 2. yikes-mailchimp-form-description-FORM_ID 
 
 **Description**
 
@@ -106,7 +106,7 @@ This filter is located in _process_form_shortcode.php_.
 ***
 
 
-###### 3.  yikes-mailchimp-redirect-timer
+#### 3.  yikes-mailchimp-redirect-timer
 
 **Description**
 
@@ -147,7 +147,7 @@ This filter is located in _process_form_shortcode.php_.
 
 ***
 
-###### 4. yikes-mailchimp-before-submission
+#### 4. yikes-mailchimp-before-submission
 
 **Description**
 
@@ -200,7 +200,7 @@ This filter is located in _process_form_submission.php_ & _process_form_submissi
 ***
 
 
-###### 5. yikes-mailchimp-before-submission-FORM_ID
+#### 5. yikes-mailchimp-before-submission-FORM_ID
 
 **Description**
 
@@ -270,7 +270,7 @@ This filter is located in _process_form_submission.php_ & _process_form_submissi
 ***
 
 
-###### 8. yikes-mailchimp-user-role-access
+#### 8. yikes-mailchimp-user-role-access
 
 **Description**
 
@@ -315,7 +315,7 @@ This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_ & 
 ## Actions
 
 
-###### 1. yikes-mailchimp-menu
+#### 1. yikes-mailchimp-menu
 
 **Description**
 
@@ -363,7 +363,7 @@ This filter is located in _class-yikes-inc-easy-mailchimp-extender-admin.php_.
 ***
 
 
-###### 2. yikes-mailchimp-after-submission
+#### 2. yikes-mailchimp-after-submission
 
 **Description**
 
@@ -435,7 +435,7 @@ This filter is located in _process_form_submission.php_ & _process_form_submissi
 ***
 
 
-###### 3. yikes-mailchimp-after-submission-FORM_ID
+#### 3. yikes-mailchimp-after-submission-FORM_ID
 
 **Description**
 
@@ -507,7 +507,7 @@ This filter is located in _process_form_submission.php_ & _process_form_submissi
 ***
 
 
-###### 4. yikes-mailchimp-before-checkbox
+#### 4. yikes-mailchimp-before-checkbox
 
 **Description**
 
@@ -551,7 +551,7 @@ This filter is located in all of the checkbox integration class extensions found
 ***
 
 
-###### 5. yikes-mailchimp-after-checkbox
+#### 5. yikes-mailchimp-after-checkbox
 
 **Description**
 
