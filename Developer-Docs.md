@@ -13,8 +13,8 @@ _**In Progress...**_
 1. [yikes-mailchimp-menu](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#1-yikes-mailchimp-menu)
 2. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#2-yikes-mailchimp-after-submission)
 3. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#3-yikes-mailchimp-after-submission-form_id)
-4. [yikes-mailchimp-before-checkbox]()
-5. [yikes-mailchimp-after-checkbox]()
+4. [yikes-mailchimp-before-checkbox](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Developer-Docs#4-yikes-mailchimp-before-checkbox)
+5. [yikes-mailchimp-after-checkbox](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Developer-Docs#5-yikes-mailchimp-after-checkbox)
 
 ***
 
