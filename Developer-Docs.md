@@ -13,6 +13,8 @@ _**In Progress...**_
 1. [yikes-mailchimp-menu](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#1-yikes-mailchimp-menu)
 2. [yikes-mailchimp-after-submission](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#2-yikes-mailchimp-after-submission)
 3. [yikes-mailchimp-after-submission-FORM_ID](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs#3-yikes-mailchimp-after-submission-form_id)
+4. [yikes-mailchimp-before-checkbox]()
+5. [yikes-mailchimp-after-checkbox]()
 
 ***
 
@@ -500,3 +502,49 @@ This code should be placed in the **functions.php** file of your active theme.
 **Source Code**
 
 This filter is located in _process_form_submission.php_ & _process_form_submission_ajax.php_.
+
+
+***
+
+
+###### 4. yikes-mailchimp-before-checkbox
+
+**Description**
+
+This action is executed before the checkbox integration (comment form, registraion form, easy digital downloads, woocommerce etc.) is rendered on the page. This is useful to place any type of content before the checkbox.
+
+**Usage**
+
+Applies to all checkbox integrations.
+
+```php
+do_action( 'yikes-mailchimp-before-checkbox' , $this->type )
+```
+
+**Parameters**
+* **$this->type** 
+
+The type of integration being rendered( ie. comment_form, registration_form, easy_digital_downloads etc)
+
+
+**Examples**
+
+This example will render out a small disclaimer before the checkbox is rendered on the page.
+```php
+function content_for_checkboxes( $integration_type ) {
+		echo '<p style="display:block;margin:.75em 0;">
+					<em>
+						<small>We will never sell or trade your personal info, this is for internal use only.</small>
+					</em>
+				</p>';	
+}
+// after the checkbox
+add_filter( 'yikes-mailchimp-after-checkbox' , 'content_for_checkboxes' );
+```
+**Placement**
+
+This code should be placed in the **functions.php** file of your active theme.
+
+**Source Code**
+
+This filter is located in all of the checkbox integration class extensions found in, 'public/classes/checkbox-integrations/`.
