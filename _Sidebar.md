@@ -21,3 +21,4 @@
 [common_issues]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Setup-Guide#common-issues-and-errors
 [plugin_usage]: https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Plugin-Usage
 #### 5. [Developer Docs](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/developer-docs)
+#### 6. [Publishing Releases](https://github.com/yikesinc/yikes-inc-easy-mailchimp-extender/wiki/Publishing-Releases)
