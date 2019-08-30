@@ -1,4 +1,4 @@
-When you're maintaining a plugin it's important to make sure you do so consistently. This guide will serve as a standard for Freddie while maintaining the YIKES Plugins.
+When you're maintaining a plugin it's important to make sure you do so consistently. This guide will serve as a standard for maintaining the YIKES Plugins.
 
 When working on a plugin for the first time you'll need to set it up in a few locations on your computer.
 
